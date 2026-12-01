@@ -1,12 +1,7 @@
 <div align="center">
   <h1>🎮 SheeshFr's Mods</h1>
   <p><b>Game mods, quality-of-life overhauls, native PC ports &amp; clean-room console decompilations.</b></p>
-  <p>
-    Vibe coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a> &nbsp;·&nbsp;
-    <a href="https://sheesh.gg"><b>sheesh.gg</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/sheesh-dot-gg"><b>sheesh-dot-gg</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/sheeshfr-utilities"><b>sheeshfr-utilities</b></a>
-  </p>
+  <p>Vibe Coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a></p>
 </div>
 
 ---
@@ -53,3 +48,36 @@
 |---|---|---|---|
 | **`twine64-decomp`** | Nintendo 64 | Clean-room Semantic C99 | 007: The World Is Not Enough (N64) semantic decompilation &amp; native PC port research |
 | **`evergrace-decomp`** | PlayStation 2 | Clean-room Semantic C99 | Evergrace (PS2) semantic decompilation &amp; native PC port research |
+
+---
+
+## Other Projects
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://sheesh.gg">
+        <img src="https://sheesh.gg/assets/sheesh.png" alt="sheesh.gg Logo" height="64" />
+      </a>
+      <br />
+      <a href="https://sheesh.gg"><b>sheesh.gg</b></a>
+      <p>Main hub, blog &amp; web home for SheeshFr.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/sheeshfr-utilities">
+        <img src="https://avatars.githubusercontent.com/u/362146968?v=4" alt="SheeshFr's Utilities Logo" width="64" height="64" />
+      </a>
+      <br />
+      <a href="https://github.com/sheeshfr-utilities"><b>SheeshFr's Utilities</b></a>
+      <p>Focused, zero-bloat PC &amp; controller utilities.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/sheesh-dot-gg">
+        <img src="https://avatars.githubusercontent.com/u/362146707?v=4" alt="sheesh-dot-gg Logo" width="64" height="64" />
+      </a>
+      <br />
+      <a href="https://github.com/sheesh-dot-gg"><b>sheesh-dot-gg</b></a>
+      <p>Self-hosted web tools, Cedar &amp; creative web projects.</p>
+    </td>
+  </tr>
+</table>

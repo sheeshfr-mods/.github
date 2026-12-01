@@ -1,0 +1,55 @@
+<div align="center">
+  <h1>🎮 SheeshFr's Mods</h1>
+  <p><b>Game mods, quality-of-life overhauls, native PC ports &amp; clean-room console decompilations.</b></p>
+  <p>
+    Vibe coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a> &nbsp;·&nbsp;
+    <a href="https://sheesh.gg"><b>sheesh.gg</b></a> &nbsp;·&nbsp;
+    <a href="https://github.com/sheesh-dot-gg"><b>sheesh-dot-gg</b></a> &nbsp;·&nbsp;
+    <a href="https://github.com/sheeshfr-utilities"><b>sheeshfr-utilities</b></a>
+  </p>
+</div>
+
+---
+
+## Featured Public Release
+
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <a href="https://github.com/sheeshfr-mods/FarCry-Sheesh-Mod">
+        <img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/logo.png" alt="Far Cry — Sheesh! Mod Logo" width="128" />
+      </a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/sheeshfr-mods/FarCry-Sheesh-Mod">Far Cry — Sheesh! Mod</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Language-C%2B%2B-f34b7d?style=flat-square" alt="C++" />
+        <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+      </p>
+      <p>A modern gameplay and quality-of-life overhaul for <b>Far Cry (2004)</b> built to make the classic run and feel great on modern PCs across GOG, Steam, and retail.</p>
+      <p><b>Highlights:</b> True ADS combat, field bandage healing, modernized QoL systems, and extra interactive touches.</p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/main_menu.jpg" alt="Far Cry Sheesh Mod Main Menu" width="100%" /></td>
+      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/true_ads.jpg" alt="True ADS Combat" width="100%" /></td>
+    </tr>
+    <tr>
+      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/field_bandage.jpg" alt="Field Bandage Healing" width="100%" /></td>
+      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/pet_the_pigs.jpg" alt="Pet the Boars" width="100%" /></td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## In the Lab (Private / WIP)
+
+| Project | Platform | Stack | Scope |
+|---|---|---|---|
+| **`twine64-decomp`** | Nintendo 64 | Clean-room Semantic C99 | 007: The World Is Not Enough (N64) semantic decompilation &amp; native PC port research |
+| **`evergrace-decomp`** | PlayStation 2 | Clean-room Semantic C99 | Evergrace (PS2) semantic decompilation &amp; native PC port research |

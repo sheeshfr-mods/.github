@@ -42,12 +42,9 @@
 
 ---
 
-## In the Lab (Private / WIP)
+## In the Lab
 
-| Project | Platform | Stack | Scope |
-|---|---|---|---|
-| **`twine64-decomp`** | Nintendo 64 | Clean-room Semantic C99 | 007: The World Is Not Enough (N64) semantic decompilation &amp; native PC port research |
-| **`evergrace-decomp`** | PlayStation 2 | Clean-room Semantic C99 | Evergrace (PS2) semantic decompilation &amp; native PC port research |
+*Nothing in the lab right now — check back soon.*
 
 ---
 
